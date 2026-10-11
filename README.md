@@ -6,9 +6,12 @@ Spendy is a cross-platform personal expense tracking application built with Flut
 
 - Add and manage daily expenses
 - Track personal spending
+- Search records by category or note
+- Filter income and expenses
+- Organize transactions by category
+- View expense tracking information
 - Simple and user-friendly interface
 - Cross-platform support
-- Structured expense management
 - Clean Flutter-based UI
 
 ## Technologies Used
@@ -22,16 +25,18 @@ Spendy is a cross-platform personal expense tracking application built with Flut
 
 - `lib/` – main Flutter application source code
 - `assets/` – application icons and assets
+- `screenshots/` – project interface screenshots
 - `android/` – Android platform files
 - `ios/` – iOS platform files
 - `web/` – web platform files
 - `linux/` – Linux platform files
 - `macos/` – macOS platform files
 - `pubspec.yaml` – Flutter dependencies and project configuration
+- `pubspec.lock` – locked dependency versions
 
 ## Getting Started
 
-1. Clone the repository:
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/Tohusss/spendy-app.git
