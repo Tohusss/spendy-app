@@ -38,5 +38,16 @@ Spendy is a cross-platform personal expense tracking application built with Flut
 
 ### 1. Clone the Repository
 
+## Screenshots
+
+### Home Screen
+![Home Screen](screenshots/Home-screen.png)
+
+### Categories
+![Categories](screenshots/categories.png)
+
+### Expense Tracking
+![Expense Tracking](screenshots/tracking.png)
+
 ```bash
 git clone https://github.com/Tohusss/spendy-app.git
