@@ -34,10 +34,6 @@ Spendy is a cross-platform personal expense tracking application built with Flut
 - `pubspec.yaml` – Flutter dependencies and project configuration
 - `pubspec.lock` – locked dependency versions
 
-## Getting Started
-
-### 1. Clone the Repository
-
 ## Screenshots
 
 ### Home Screen
@@ -49,5 +45,11 @@ Spendy is a cross-platform personal expense tracking application built with Flut
 ### Expense Tracking
 ![Expense Tracking](screenshots/tracking.png)
 
+## Getting Started
+
 ```bash
 git clone https://github.com/Tohusss/spendy-app.git
+cd spendy-app
+flutter pub get
+flutter run
+```
